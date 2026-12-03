@@ -1,8 +1,6 @@
 module Main where
 
-import Data.Map as M
 import Data.List
-import Debug.Trace
 
 data Colour = R | V | B | G | Y | O
   deriving (Eq, Ord, Show)
@@ -13,8 +11,7 @@ parse 'y' = Y ; parse 'g' = G
 parse 'b' = B ; parse 'v' = V
 
 eu_rem :: Int -> Int -> Int
-eu_rem a b = let x = a `rem` b in
-  if x < 0 then x + b else x
+eu_rem a b = let x = a `rem` b in if x < 0 then x + b else x
 
 distanceFromTo :: Colour -> Colour -> Int
 distanceFromTo c d = (help d - help c - 1) `eu_rem` 6 + 1
