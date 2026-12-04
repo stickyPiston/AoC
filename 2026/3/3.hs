@@ -2,7 +2,6 @@
 
 module Main where
 
-import Data.List as L
 import Data.Monoid
 import Control.Monad
 import Data.HashSet as HS
