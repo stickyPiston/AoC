@@ -3,7 +3,6 @@ module Main where
 import Data.List
 import Data.List.Split
 import Data.Maybe
-import Data.Monoid
 
 data Colour = R | O | Y | G | B | V | Q | C deriving (Eq)
 type Barcode = List Colour
